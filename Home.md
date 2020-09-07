@@ -4,6 +4,8 @@ Data follows and 80/20 rule, 20% of files hold 80% of data. Many storage service
 
 The goal of `archivetar` is to reduce the file count drastically but not waste time reading large data files that are acceptable for these systems in their current format.
 
+[[https://raw.githubusercontent.com/wiki/brockpalen/archivetar/images/filesize-8-20.png|alt=filesize-80-20]]
+
 # Proposed Workflow
 
 1. Sort files into small and large
@@ -12,3 +14,5 @@ The goal of `archivetar` is to reduce the file count drastically but not waste t
 1. Tar small file lists in parallel
 1. Upload tars as they complete
 1. Optionally delete small files
+
+[[https://raw.githubusercontent.com/wiki/brockpalen/archivetar/images/workflow.png|alt=workflow.png]]
